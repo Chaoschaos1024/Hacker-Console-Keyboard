@@ -60,7 +60,7 @@ hackerconsole-keyboard/
 ## 🛠 开发与定制
 
 ### 使用立创EDA编辑
-新版键盘包含完整的立创EDA项目文件，位于 `new_version/project/` 目录下，可使用[立创EDA](https://lceda.cn)直接打开并进行修改。
+新版键盘包含完整的立创EDA项目文件，可使用[立创EDA](https://lceda.cn)直接打开并进行修改。
 
 ---
 
